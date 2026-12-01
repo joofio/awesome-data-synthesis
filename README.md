@@ -105,6 +105,7 @@ This repository contains a curated list of awesome resources for creating synthe
 #### Patients & Medical Data
 * [synthea](https://github.com/synthetichealth/synthea)
 * [BadMedicine](https://github.com/HicServices/BadMedicine)
+* [Code Sentinel Data](https://huggingface.co/codesentineldata) - Synthetic clinical datasets in OMOP CDM built from published disease models. 59 free samples on Hugging Face with paired observed/ground-truth tables.
 
 ## Metrics and dataset evaluation 
 * [datagene](https://github.com/firmai/datagene) <img src="images/python.png" width="20" heigth=20>
