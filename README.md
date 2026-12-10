@@ -88,6 +88,7 @@ This repository contains a curated list of awesome resources for creating synthe
 * [datasynthR](https://github.com/jknowles/datasynthR)
 * [synner](https://github.com/huda-lab/synner) -Generating Realistic Synthetic Data
 * [pySyntheticDatasetGenerator](https://github.com/EDS-APHP/pySyntheticDatasetGenerator) - Generate relational fictive dataset from a simple yaml description
+* [TDC](https://github.com/NickLiapin/tdcv2) - Rule-based synthetic tabular data from a short config: exact value shares, dependent fields, missing values by condition (MAR/MNAR), and time series with seasonality and noise. The same seed gives the same file. Libraries for Python, TypeScript, Java, C#, and Rust.
 
 
 
